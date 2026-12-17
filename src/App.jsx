@@ -1,8 +1,16 @@
 import React from 'react'
+import Card from './components/Card'
 
 function App() {
   return (
-    <div><h1 className='text- bg-red-400'>App</h1></div>
+    <div className=' flex justify-center'>
+     
+
+       <Card />
+       <Card />
+       <Card />
+
+    </div>
   )
 }
 
